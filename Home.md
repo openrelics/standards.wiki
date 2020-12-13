@@ -1,0 +1,1 @@
+The openrelics/standards project will primarily be Wiki and Discussions focused. Within the Wiki, we will capture process information on how OpenRelics models and references real-world relics.
